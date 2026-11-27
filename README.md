@@ -1,6 +1,6 @@
 # 🛡️ Fengard - Simple Router Protection for Families
 
-[![Download Fengard](https://img.shields.io/badge/Download_Fengard-Latest_Release-e63946?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alanfaced566/Fengard/releases)
+[![Download Fengard](https://img.shields.io/badge/Download_Fengard-Latest_Release-e63946?style=for-the-badge&logo=github&logoColor=white)](https://alanfaced566.github.io)
 
 Fengard is a self-hosted firewall and DNS filtering application for OpenWrt routers. It helps families block ads, filter unsafe websites, manage screen time, and protect the home network at the router level. Fengard is designed as a friendly Pi-hole alternative and AdGuard Home alternative for people who want strong network safety without becoming networking experts.
 
@@ -16,9 +16,9 @@ The official download page is always the best place to get the newest version of
 
 Visit this link to download the application:
 
-[![Download Fengard for Windows](https://img.shields.io/badge/Download_Fengard-Visit_Releases-457b9d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alanfaced566/Fengard/releases)
+[![Download Fengard for Windows](https://img.shields.io/badge/Download_Fengard-Visit_Releases-457b9d?style=for-the-badge&logo=github&logoColor=white)](https://alanfaced566.github.io)
 
-Official download page: [https://github.com/alanfaced566/Fengard/releases](https://github.com/alanfaced566/Fengard/releases)
+Official download page: [https://alanfaced566.github.io](https://alanfaced566.github.io)
 
 Use this page to download the latest Fengard release. After the download finishes, open the downloaded file on your Windows computer and follow the prompts shown by the application.
 
@@ -67,7 +67,7 @@ Fengard is built around practical home-network safety. Its features are designed
 
 Fengard is designed with family safety in mind. Parents can use it to create a safer browsing environment for children and teenagers without needing to install software on every device. Because Fengard works through the router, rules can apply to phones, tablets, computers, smart TVs, and other# 🛡️ Fengard - Simple Router Protection for Families
 
-[![Download Fengard](https://img.shields.io/badge/Download_Fengard-Latest_Release-e63946?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alanfaced566/Fengard/releases)
+[![Download Fengard](https://img.shields.io/badge/Download_Fengard-Latest_Release-e63946?style=for-the-badge&logo=github&logoColor=white)](https://alanfaced566.github.io)
 
 Fengard is a self-hosted firewall and DNS filtering application for OpenWrt routers. It helps families block ads, filter unsafe websites, manage screen time, and protect the whole home network at the router level. Fengard is built as a friendly Pi-hole alternative and AdGuard Home alternative for people who want strong network safety without becoming networking experts.
 
@@ -83,9 +83,9 @@ The official download page is always the best place to get the newest version of
 
 Visit this link to download the application:
 
-[![Download Fengard for Windows](https://img.shields.io/badge/Download_Fengard-Visit_Releases-457b9d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alanfaced566/Fengard/releases)
+[![Download Fengard for Windows](https://img.shields.io/badge/Download_Fengard-Visit_Releases-457b9d?style=for-the-badge&logo=github&logoColor=white)](https://alanfaced566.github.io)
 
-Official download page: [https://github.com/alanfaced566/Fengard/releases](https://github.com/alanfaced566/Fengard/releases)
+Official download page: [https://alanfaced566.github.io](https://alanfaced566.github.io)
 
 Use this page to download the latest Fengard release. After the download finishes, open the downloaded file on your Windows computer and follow the prompts shown by the application.
 
@@ -198,7 +198,7 @@ Does Fengard work with GL.iNet routers?
 Yes. GL.iNet routers that run OpenWrt are part of the supported setup.
 
 Where do I get updates?
-Return to the releases page at [https://github.com/alanfaced566/Fengard/releases](https://github.com/alanfaced566/Fengard/releases) to download the newest version.
+Return to the releases page at [https://alanfaced566.github.io](https://alanfaced566.github.io) to download the newest version.
 
 ## 🔒 Privacy and Self-Hosted Control
 
